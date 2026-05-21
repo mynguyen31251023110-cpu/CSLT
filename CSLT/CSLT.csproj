@@ -5,6 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <StartupObject>CSLT.EX6.B1_B10</StartupObject>
   </PropertyGroup>
 
 </Project>
